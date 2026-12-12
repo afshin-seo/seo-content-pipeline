@@ -1,0 +1,6 @@
+{
+  "_comment": "Copy to qa_profiles.json (git-ignored). One business profile per site key: voice rules, what counts as an invented fact, and VERIFIED facts the QA gate must not flag.",
+  "example": "Example Plumbing (plumbing.example, residential plumber in Austin, Texas: water heaters, drain cleaning, leak repair). Articles are impersonal third-person: no 'I'/'we' personal stories. Prices only as labelled ranges with conditions; an invented licence number, warranty, statistic, review count or code-section number is a critical fail. VERIFIED facts that are NOT invented: licensed in Texas; 24/7 emergency service.",
+  "example_fa": "Example furniture store (furniture.example, Persian online store for office chairs and desks). No invented product specs, warranties, prices, awards, customer names or statistics.",
+  "example_webflow": "Example insurance broker (insurance-broker.example). YMYL: no promised prices or approvals, no carrier names, no invented statistics; date-sensitive facts carry a 'Last reviewed' note."
+}

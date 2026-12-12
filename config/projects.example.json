@@ -1,0 +1,32 @@
+{
+  "_comment": "Copy to projects.json (git-ignored) and add one entry per site. 'dir' is relative to SEO_PIPELINE_HOME (default: repo root); that folder holds the site's .env (WP_URL, WP_USERNAME, WP_APP_PASSWORD, GSC_SITE_URL, GSC_SERVICE_ACCOUNT_FILE) and its keyword queue.",
+  "example": {
+    "domain": "plumbing.example",
+    "location": "Austin, Texas, United States",
+    "dir": "sites/example",
+    "queue": {"file": "keywords.csv", "kw": "Keyword", "title": "Article Title", "status": "Status"},
+    "pending": ["", "pending"],
+    "lang": "en",
+    "commercial_terms": "plumbers?|water heater installers?|drain cleaning service",
+    "brand": "example\\s?plumbing",
+    "local_places": ["austin", "round rock", "cedar park", "tx", "texas"]
+  },
+  "example_fa": {
+    "domain": "furniture.example",
+    "location": "",
+    "dir": "sites/example_fa",
+    "queue": {"file": "keywords.csv", "kw": "Keyword", "title": "Article Title", "status": "Status"},
+    "pending": ["", "pending"],
+    "lang": "fa",
+    "serp": false,
+    "commercial_terms": "خرید|قیمت|فروش|فروشگاه|سفارش"
+  },
+  "example_webflow": {
+    "domain": "insurance-broker.example",
+    "dir": "sites/example_webflow",
+    "queue": null,
+    "sitemap": "https://insurance-broker.example/sitemap.xml",
+    "sitemap_rules": [["/[a-z-]+-health-insurance/?$", "location"], ["/(open-enrollment|special-enrollment)", "service"]],
+    "commercial_terms": "brokers?|agents?|quotes?|enroll(?:ment)?"
+  }
+}
