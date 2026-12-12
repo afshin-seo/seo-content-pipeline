@@ -1,0 +1,27 @@
+# secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# real site config and any JSON key files (service accounts etc.)
+*.json
+!config/projects.example.json
+!config/qa_profiles.example.json
+
+# site folders with credentials and keyword queues
+sites/
+
+# caches, logs and generated output
+seo_pipeline/serp_cache/
+seo_pipeline/cannibal_cache/
+seo_pipeline/briefs/
+seo_pipeline/data/
+seo_pipeline/kw_data/
+*.log
+*.jsonl
+__pycache__/
+*.pyc
+.venv/
+venv/
